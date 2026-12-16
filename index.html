@@ -48,8 +48,8 @@
             </div>
         </div>
 
-        <div class="lgTit">Northwind Traders is a sample application built using .NET 9, ASP.NET Core and Entity Framework Core.</div>
-        <div class="desc">Now updated based on SSW's new <a href="https://github.com/SSWConsulting/SSW.CleanArchitecture" style="color: white;text-decoration: underline">Clean Architecture Template</a>.</div>
+        <div class="lgTit">Northwind Traders is a sample application built using .NET 11, ASP.NET Core and Entity Framework Core.</div>
+        <div class="desc">Now updated based on SSW's <a href="https://github.com/SSWConsulting/SSW.CleanArchitecture" style="color: white;text-decoration: underline">Clean Architecture Template</a>.</div>
         <div class="desc">We've revived the Northwind Traders database from the Access days!</div>
         <div class="down text-center">
             <a href="#video">
@@ -150,17 +150,17 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-6 col-md-6 d-block d-sm-none">
-                <img src="images/Group 13.png" alt="" class="img-fluid">
+                <img src="images/scalar-api-reference.png" alt="" class="img-fluid">
             </div>
             <div class="col-lg-6 col-md-6">
                 <div class="comLgTit2"><span>Self-documented<br> API</span></div>
-                <div class="desc">Swagger gives you a nice UI automatically generated on top of your WebAPI methods
+                <div class="desc">Scalar gives you a nice UI automatically generated on top of your WebAPI methods
                 </div>
-                <a href="https://rules.ssw.com.au/rules-to-better-web-api-rest" class="btns" target="_blank">See Our
+                <a href="https://www.ssw.com.au/rules/rules-to-better-web-api-rest" class="btns" target="_blank">See Our
                     Rules to Better REST</a>
             </div>
             <div class="col-lg-6 col-md-6 d-none d-sm-block">
-                <img src="images/Group 13.png" alt="" class="img-fluid">
+                <img src="images/scalar-api-reference.png" alt="" class="img-fluid">
             </div>
         </div>
     </div>
@@ -175,10 +175,10 @@
                 <a href="https://github.com/SSWConsulting/SSW.CleanArchitecture" class="btns" target="_blank">.NET Template</a>
             </div>
             <div class="col-md-3 left float-left">
-                <a href="https://rules.ssw.com.au/rules-to-better-clean-architecture" class="btns-secondary" target="_blank">Rules</a>
+                <a href="https://www.ssw.com.au/rules/rules-to-better-clean-architecture" class="btns-secondary" target="_blank">Rules</a>
             </div>
             <div class="col-md-3 left float-left">
-                <a href="https://www.ssw.com.au/events/clean-architecture-workshop" class="btns-secondary" target="_blank">Training</a>
+                <a href="https://www.ssw.com.au/events/enterprise-agentic-engineering" class="btns-secondary" target="_blank">Training</a>
             </div>
             <div class="col-md-3 left float-left">
                 <a href="https://github.com/SSWConsulting/awesome-clean-architecture" class="btns-secondary" target="_blank">Resources</a>
@@ -204,7 +204,7 @@
             <div class="item">
                 <div class="tit">What technologies are used in Northwind365?</div>
                 <div class="desc">Northwind365 is built in ASP.NET Core with Entity Framework Core, with an Angular UI. It
-                    also makes extensive use of AutoMapper and MediatR.
+                    also makes extensive use of MediatR.
                 </div>
             </div>
 
@@ -260,10 +260,11 @@
                 <a href="https://twitter.com/SSW_TV" target="_blank"><img src="images/icon_twitter.png" alt=""></a>
                 <a href="https://youtube.com/ssw_tv" target="_blank"><img src="images/icon_youtube.png" alt=""></a>
             </div>
-            <div class="col-lg-6 col-md-6 right">© Copyright 2024 - SSW</div>
+            <div class="col-lg-6 col-md-6 right">© Copyright <span id="year"></span> - SSW</div>
         </div>
     </div>
 </div>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 <script src="js/jquery-3.5.1.min.js"></script>
 <script src="js/popper.min.js"></script>
 <script src="js/bootstrap.min.js"></script>
